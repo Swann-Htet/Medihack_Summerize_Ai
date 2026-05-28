@@ -1,0 +1,149 @@
+{
+  "records": [
+    {
+      "patient_id": "P1001",
+      "name": "John Smith",
+      "age": 42,
+      "gender": "Male",
+      "blood_type": "O+",
+      "diagnosis": "Type 2 Diabetes",
+      "medications": ["Metformin", "Insulin"],
+      "allergies": ["Penicillin"],
+      "doctor": "Dr. Sarah Johnson",
+      "department": "Endocrinology",
+      "last_visit": "2026-05-10",
+      "next_appointment": "2026-06-12",
+      "doctor_notes": "Patient blood sugar improving slowly. Continue monitoring diet and exercise.",
+      "vital_signs": {
+        "blood_pressure": "130/85",
+        "heart_rate": 76,
+        "temperature": 36.7,
+        "oxygen_level": 98
+      },
+      "insurance": {
+        "provider": "HealthCare Plus",
+        "policy_number": "HCP-99231"
+      },
+      "emergency_contact": {
+        "name": "Emma Smith",
+        "phone": "+1-555-1200"
+      }
+    },
+    {
+      "patient_id": "P1002",
+      "name": "Michael Brown",
+      "age": 55,
+      "gender": "Male",
+      "blood_type": "A+",
+      "diagnosis": "Hypertension",
+      "medications": ["Lisinopril", "Amlodipine"],
+      "allergies": [],
+      "doctor": "Dr. Kevin Lee",
+      "department": "Cardiology",
+      "last_visit": "2026-05-12",
+      "next_appointment": "2026-06-18",
+      "doctor_notes": "Blood pressure stable after medication adjustment.",
+      "vital_signs": {
+        "blood_pressure": "145/90",
+        "heart_rate": 80,
+        "temperature": 36.5,
+        "oxygen_level": 97
+      },
+      "insurance": {
+        "provider": "MediCare Premium",
+        "policy_number": "MCP-10332"
+      },
+      "emergency_contact": {
+        "name": "Linda Brown",
+        "phone": "+1-555-4521"
+      }
+    },
+    {
+      "patient_id": "P1003",
+      "name": "Sophia Davis",
+      "age": 30,
+      "gender": "Female",
+      "blood_type": "B+",
+      "diagnosis": "Asthma",
+      "medications": ["Albuterol Inhaler"],
+      "allergies": ["Dust", "Pollen"],
+      "doctor": "Dr. Emily White",
+      "department": "Pulmonology",
+      "last_visit": "2026-05-08",
+      "next_appointment": "2026-06-20",
+      "doctor_notes": "Mild asthma symptoms during seasonal changes.",
+      "vital_signs": {
+        "blood_pressure": "118/76",
+        "heart_rate": 72,
+        "temperature": 36.6,
+        "oxygen_level": 99
+      },
+      "insurance": {
+        "provider": "LifeShield",
+        "policy_number": "LS-88231"
+      },
+      "emergency_contact": {
+        "name": "Olivia Davis",
+        "phone": "+1-555-9922"
+      }
+    },
+    {
+      "patient_id": "P1004",
+      "name": "Daniel Wilson",
+      "age": 67,
+      "gender": "Male",
+      "blood_type": "AB-",
+      "diagnosis": "Coronary Artery Disease",
+      "medications": ["Atorvastatin", "Aspirin"],
+      "allergies": ["Shellfish"],
+      "doctor": "Dr. Robert King",
+      "department": "Cardiology",
+      "last_visit": "2026-05-15",
+      "next_appointment": "2026-06-25",
+      "doctor_notes": "Patient recovering well after bypass surgery.",
+      "vital_signs": {
+        "blood_pressure": "138/84",
+        "heart_rate": 74,
+        "temperature": 36.4,
+        "oxygen_level": 96
+      },
+      "insurance": {
+        "provider": "United Medical",
+        "policy_number": "UM-77210"
+      },
+      "emergency_contact": {
+        "name": "Sarah Wilson",
+        "phone": "+1-555-7711"
+      }
+    },
+    {
+      "patient_id": "P1005",
+      "name": "Emily Clark",
+      "age": 25,
+      "gender": "Female",
+      "blood_type": "O-",
+      "diagnosis": "Migraine",
+      "medications": ["Sumatriptan"],
+      "allergies": ["Latex"],
+      "doctor": "Dr. Rachel Green",
+      "department": "Neurology",
+      "last_visit": "2026-05-18",
+      "next_appointment": "2026-06-28",
+      "doctor_notes": "Migraine frequency reduced after medication.",
+      "vital_signs": {
+        "blood_pressure": "115/72",
+        "heart_rate": 69,
+        "temperature": 36.8,
+        "oxygen_level": 99
+      },
+      "insurance": {
+        "provider": "CareOne",
+        "policy_number": "CO-99200"
+      },
+      "emergency_contact": {
+        "name": "James Clark",
+        "phone": "+1-555-6233"
+      }
+    }
+  ]
+}

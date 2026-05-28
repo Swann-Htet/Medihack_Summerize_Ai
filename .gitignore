@@ -1,0 +1,52 @@
+# --- Dependencies ---
+node_modules/
+**/node_modules/
+.pnp
+.pnp.js
+
+# --- Build outputs ---
+.next/
+out/
+dist/
+build/
+*.tsbuildinfo
+
+# --- Env / secrets ---
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# --- Logs ---
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+backend/logs/*.log
+
+# --- Runtime / cache ---
+.cache/
+.parcel-cache/
+.turbo/
+coverage/
+.nyc_output/
+
+# --- Editor / OS ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- App-specific generated data ---
+examples/result.json
+examples/patient_summaries.json
+
+# --- Misc ---
+*.zip
+*.tar.gz
+.tmp/
+tmp/
